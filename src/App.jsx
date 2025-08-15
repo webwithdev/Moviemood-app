@@ -88,7 +88,7 @@ const loadtrendingMovies= async()=>{
 <h2>Trending Movies</h2>
 <ul className=' z-20 md:p-5 max-sm:p-0'>
   {trendingMovies.map((movie, index)=>{
-  return( <li className='hover:scale-200 ease-out duration-100 transition-all duration-300 group-hover:blur-sm hover:!blur-none hover:z-50' key={movie.$id}>
+  return( <li className='hover:scale-200 ease-out transition-all duration-300 group-hover:blur-sm hover:!blur-none hover:z-50' key={movie.$id}>
 <p>{index + 1}</p>
 <img className='rounded-xl' src={movie.poster_url} alt="{movie.title}" />
     </li>)
